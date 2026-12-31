@@ -5,7 +5,27 @@ I'm a software developer with **8+ years of experience** building and maintainin
 
 I work across **Frontend, Mobile, Backend, APIs, databases, and system architecture**, focusing on clean architecture, performance, maintainable code, scalable systems, and great user experiences.
 
-<p align="left">   <a href="https://portofolio-rez.vercel.app/">     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" alt="Portfolio" />   </a>   <br/>   <a href="https://www.linkedin.com/in/reza-salehi-28b040228/">     <img src="https://img.shields.io/badge/LinkedIn-Reza%20Salehi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />   </a>   <br/>   <a href="https://t.me/rezasalehidev">     <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />   </a>   <br/>   <a href="mailto:rezasalehidev@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />   </a>   <br/>   <a href="https://www.npmjs.com/~rezasalehidev">     <img src="https://img.shields.io/badge/npm-My%20Packages-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Packages" />   </a> </p>
+<p align="left">
+  <a href="https://portofolio-rez.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" alt="Portfolio" />
+  </a>
+  <br/>
+  <a href="https://www.linkedin.com/in/reza-salehi-28b040228/">
+    <img src="https://img.shields.io/badge/LinkedIn-Reza%20Salehi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <br/>
+  <a href="https://t.me/rezasalehidev">
+    <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <br/>
+  <a href="mailto:rezasalehidev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <br/>
+  <a href="https://www.npmjs.com/~rezasalehidev">
+    <img src="https://img.shields.io/badge/npm-My%20Packages-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Packages" />
+  </a>
+</p>
 
 ---
 
@@ -38,7 +58,7 @@ I work across **Frontend, Mobile, Backend, APIs, databases, and system architect
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,django,flask" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,django,flask,php,laravel" alt="Backend Technologies" />
 </p>
 
 - Node.js
@@ -46,18 +66,21 @@ I work across **Frontend, Mobile, Backend, APIs, databases, and system architect
 - Python
 - Django & Django REST Framework
 - Flask
+- PHP
+- Laravel
 - RESTful APIs & Backend Architecture
 - Authentication, Authorization & API Integration
 
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="Database Technologies" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" alt="Database Technologies" />
 </p>
 
 - PostgreSQL
 - MongoDB
 - Redis
+- MySQL
 - Database Design & Query Optimization
 - Data Modeling & API Data Management
 
@@ -132,7 +155,7 @@ Continuously improving my ability to design and build reliable, maintainable, an
 - 🌐 Experienced in modern frontend development and web application architecture
 - 📱 Experienced in cross-platform mobile development
 - ⚙️ Work across frontend, backend, and mobile technologies
-- 🗄️ Experienced in API development and database integration
+- 🗄️ Experienced in API development with Node.js, NestJS, Django, Flask, PHP, and Laravel
 - 🏗️ Focused on clean code, maintainable architecture, and scalable applications
 - ☁️ Expanding my DevOps and cloud engineering skills
 - 🤖 Exploring AI engineering and LLM-powered applications
